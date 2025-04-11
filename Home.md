@@ -3,9 +3,9 @@
 
 2. Use Cases
    * Running data collecting
-* * FR1: Initialize user with Name, Weight, Height, Age, Gender
-* * FR2: data of running like duration and distance should be entered
-* * FR3: date should be entered
+*       FR1: Initialize user with Name, Weight, Height, Age, Gender
+*       FR2: data of running like duration and distance should be entered
+*       FR3: date should be entered
    * Running data analyzing
 * * FR4: calculate pace for a running based on input duration and distance
 * * FR5: estimate calories burned by the input running
