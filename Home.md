@@ -14,5 +14,5 @@
      * [FR7: print out report based on input option](https://github.com/henrylt/CS690-FinalProject/issues/10)
      * [FR8: show running data in a selected range by date](https://github.com/henrylt/CS690-FinalProject/issues/11)
    * Non Functional requirement
-    * [NF1: create an account](https://github.com/henrylt/CS690-FinalProject/issues/3)
-    * [NF2: input profile](https://github.com/henrylt/CS690-FinalProject/issues/12)
+     * [NF1: create an account](https://github.com/henrylt/CS690-FinalProject/issues/3)
+     * [NF2: input profile](https://github.com/henrylt/CS690-FinalProject/issues/12)
