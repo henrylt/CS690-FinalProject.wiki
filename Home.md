@@ -7,7 +7,7 @@
      * [FR2: date and weight should be entered](https://github.com/henrylt/CS690-FinalProject/issues/5)
    * Running data analyzing
      * [FR3: calculate pace for a running based on input duration and distance](https://github.com/henrylt/CS690-FinalProject/issues/6)
-     * [FR4: estimate calories burned by the input running](https://github.com/henrylt/CS690-FinalProject/issues/7)
+     * [FR4: estimate calories burned by the input running and calculate BMI](https://github.com/henrylt/CS690-FinalProject/issues/7)
      * [FR5: summarize latest 7 days running data.](https://github.com/henrylt/CS690-FinalProject/issues/8)
      * [FR6: show running data statistics weekly, monthly](https://github.com/henrylt/CS690-FinalProject/issues/9)
    * Analysis report
