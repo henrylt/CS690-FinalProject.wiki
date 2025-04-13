@@ -1,1 +1,3 @@
-![image](https://github.com/user-attachments/assets/ffcc6982-a489-42a7-b36d-7bd93a6a6dcd)
+# Domain model
+![image](https://github.com/user-attachments/assets/a6f72035-cc1f-45ac-b104-610cb49a537c)
+
