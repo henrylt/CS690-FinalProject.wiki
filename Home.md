@@ -4,7 +4,7 @@
 ## Use Cases
    * Running data collecting
      * [FR1: data of running like duration and distance should be entered](https://github.com/henrylt/CS690-FinalProject/issues/4)
-     * [FR2: date should be entered](https://github.com/henrylt/CS690-FinalProject/issues/5)
+     * [FR2: date and weight should be entered](https://github.com/henrylt/CS690-FinalProject/issues/5)
    * Running data analyzing
      * [FR3: calculate pace for a running based on input duration and distance](https://github.com/henrylt/CS690-FinalProject/issues/6)
      * [FR4: estimate calories burned by the input running](https://github.com/henrylt/CS690-FinalProject/issues/7)
