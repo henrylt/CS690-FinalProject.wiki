@@ -59,3 +59,4 @@ Ryan flips through a pile of old notes but doesn’t find any inspiration. It’
    * Non Functional requirement
      * [NF1: create an account](https://github.com/henrylt/CS690-FinalProject/issues/3) MEDIUM
      * [NF2: input profile](https://github.com/henrylt/CS690-FinalProject/issues/12) MEDIUM
+     * [NF3: validate input](https://github.com/henrylt/CS690-FinalProject/issues/11) MEDIUM
