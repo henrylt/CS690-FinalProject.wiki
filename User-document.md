@@ -30,6 +30,8 @@
    <br/>if the two passwords doesn't match, new password should be entered. <br/>
 ![image](https://github.com/user-attachments/assets/fdbcedb3-71c6-4c24-8ac7-5b227acc0bbc)
 3. If the password is created successfully, user profile will need to create. <br/>
+![image](https://github.com/user-attachments/assets/cf19867f-0a6b-4edc-a252-0af8dc9635b0)
+
 
 
 
