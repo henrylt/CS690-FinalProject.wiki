@@ -12,11 +12,11 @@
     * password: 123456
 
 # Log In
-1. Enter 1 on the menu to login, A prompt will be shown to enter user name.
+1. Enter 1 on the menu to login, A prompt will be shown to enter user name. <br/>
 ![image](https://github.com/user-attachments/assets/c4c98a83-83d8-4da9-ace6-0bd8790e5f56)
-2. If the input user doesn't existing. A message will be shown to indicate trying to enter user name again. And allowed login attempt will be reduced by 1. Maximum three times attempt is allowed to login.
+2. If the input user doesn't existing. A message will be shown to indicate trying to enter user name again. And allowed login attempt will be reduced by 1\. Maximum three times attempt is allowed to login. <br/>
 ![image](https://github.com/user-attachments/assets/9a72c369-bf1c-44e5-bd4d-e50fe4d25e2a)
-3. If the input password is wrong, Wrong password message will be shown on the console, remain attempt will be also shown.
+3. If the input password is wrong, Wrong password message will be shown on the console, remain attempt will be also shown.<br/>
 ![image](https://github.com/user-attachments/assets/54d9ef5c-a254-4e3a-bcf0-d99f5eb0b3dc)
 4.
 
