@@ -26,3 +26,9 @@ The release package of RunningLog app could be downloaded [here](https://github.
 
 3. Released executable file will found in the follow folder.
 > CS690-FinalProject/RunningLogSln/RunningLog/bin/Release/net8.0/publish
+
+### Release on Github
+1. Rename the publish folder to RunningLog and zip it.
+2. Create a version tag under releases, which could be accessed at project repo main page.
+3. Upload the publish zip file in release page then click the 'release' button.
+
