@@ -40,7 +40,7 @@
 ![image](https://github.com/user-attachments/assets/13f9ff55-4e03-4bc0-bb05-856a68823b59)
 2. Edit running log. If editing running log is selected, all existing with order no. will be displayed. <br/>
 ![image](https://github.com/user-attachments/assets/df5d6462-9d57-424d-a017-16e34ec3e598)
-<br/> if no log needs to be edited, enter Q back to previous menu. Otherwise enter the number of log which is intended to be edit, editable items will be shown. the selected log could be deleted as well by enter 3\. Enter 4 to exit to back to running log menu. <br/>
+<br/> if no log needs to be edited, enter Q back to previous menu. Otherwise enter the number of log which is intended to be edited, editable items will be shown. the selected log could be deleted as well by enter 3\. Enter 4 to exit to back to running log menu. <br/>
 ![image](https://github.com/user-attachments/assets/34543dff-a238-4ce3-82b9-3caf549a9721)
 3. Review running logs. Menu is shown down below. <br/>
 ![image](https://github.com/user-attachments/assets/2126b1f9-22cc-4ad3-8781-28eeb23e4b96)
