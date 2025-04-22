@@ -10,7 +10,7 @@ This app is to record user's running logs, and provide some brief reports.
 
 ## Run the application
 > cd RunningLogSln/RunningLog
-<br/>
+then
 > dotnet run
 
 ## Application structure
@@ -28,6 +28,17 @@ RunningLogSln{ <br/>
   &ensp; &ensp; &ensp; &ensp; User.cs <br/>
                   &ensp; &ensp;  } <br/>
              } <br/>
+
+
+## Key models
+1. User <br/>
+  * username - string, store user name
+  * password - string, store encrypt password
+  * age - int, store age
+  * weight - double, store weight info
+  * height - double, store height
+  * gender - string, store gender info
+  all these info are used to authenticate user or calculate running data. <br/>
 
 
 
