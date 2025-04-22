@@ -33,7 +33,8 @@
 ![image](https://github.com/user-attachments/assets/cf19867f-0a6b-4edc-a252-0af8dc9635b0)
 
 # Running Log Process
-## Running Log Menu, enter corresponding item number to select option.
+## Running Log Menu
+Enter corresponding item number to select option.
 ![image](https://github.com/user-attachments/assets/7a726bd4-9447-47cd-a683-c330b01d962e)
 1. Input new running log. Enter running date, duration, distance and weight as required. <br/>
 ![image](https://github.com/user-attachments/assets/13f9ff55-4e03-4bc0-bb05-856a68823b59)
@@ -51,7 +52,9 @@
 ![image](https://github.com/user-attachments/assets/57492dcc-62fc-49f6-86a6-a19b060aa90a)
 3.4 Option 4 will show the summaries of all the logs monthly. <br/>
 ![image](https://github.com/user-attachments/assets/a5a9f9e2-a9a2-405e-ad17-36b22d326fc1)
-3.5 Option 5 is back to running log menu.
+3.5 Option 5 is back to running log menu. <br/>
+
+4. Enter 4 on the running log menu to exit the application.
 
 
 
