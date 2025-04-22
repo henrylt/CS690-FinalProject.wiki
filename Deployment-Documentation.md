@@ -17,7 +17,7 @@ The release package of RunningLog app could be downloaded [here](https://github.
 2. Enter run code command in the terminal <br/> 
 > dotnet run
 
-### Release application
+### Publish application
 1. Go to the project folder. <br/>
 > cd CS690-FinalProject/RunningLogSln/RunningLog
 
