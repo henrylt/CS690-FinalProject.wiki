@@ -30,5 +30,5 @@ The release package of RunningLog app could be downloaded [here](https://github.
 ### Release on Github
 1. Rename the publish folder to RunningLog and zip it.
 2. Create a version tag under releases, which could be accessed at project repo main page.
-3. Upload the publish zip file in release page then click the 'release' button.
+3. Upload the publish zip file in release page then click the 'Publish release' button.
 
