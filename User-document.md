@@ -34,7 +34,7 @@
 
 # Running Log Process
 ## Running Log Menu
-Enter corresponding item number to select option.
+<br/>Enter corresponding item number to select option. <br/>
 ![image](https://github.com/user-attachments/assets/7a726bd4-9447-47cd-a683-c330b01d962e)
 1. Input new running log. Enter running date, duration, distance and weight as required. <br/>
 ![image](https://github.com/user-attachments/assets/13f9ff55-4e03-4bc0-bb05-856a68823b59)
@@ -44,15 +44,15 @@ Enter corresponding item number to select option.
 ![image](https://github.com/user-attachments/assets/34543dff-a238-4ce3-82b9-3caf549a9721)
 3. Review running logs. Menu is shown down below. <br/>
 ![image](https://github.com/user-attachments/assets/2126b1f9-22cc-4ad3-8781-28eeb23e4b96)
-3.1 Option 1 will show all the logs. <br/>
+<br/>3.1 Option 1 will show all the logs. <br/>
 ![image](https://github.com/user-attachments/assets/18f22a3b-6da8-4818-9591-e65a23e58d73)
-3.2 Option 2 will show the summaries of the latest 7 day logs. <br/>
+<br/>3.2 Option 2 will show the summaries of the latest 7 day logs. <br/>
 ![image](https://github.com/user-attachments/assets/7587f2d2-ecbf-4103-8112-ef373fae87a9)
-3.3 Option 3 will show the summaries which are organized by week of all the logs. <br/>
+<br/>3.3 Option 3 will show the summaries which are organized by week of all the logs. <br/>
 ![image](https://github.com/user-attachments/assets/57492dcc-62fc-49f6-86a6-a19b060aa90a)
-3.4 Option 4 will show the summaries of all the logs monthly. <br/>
+<br/>3.4 Option 4 will show the summaries of all the logs monthly. <br/>
 ![image](https://github.com/user-attachments/assets/a5a9f9e2-a9a2-405e-ad17-36b22d326fc1)
-3.5 Option 5 is back to running log menu. <br/>
+<br/>3.5 Option 5 is back to running log menu. <br/>
 
 4. Enter 4 on the running log menu to exit the application.
 
