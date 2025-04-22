@@ -27,7 +27,7 @@
 ![image](https://github.com/user-attachments/assets/1dc75a82-c2ce-4ef8-849b-c19e063fc26c)
 2. After the username is accepted, password will need to input. <br/>
 ![image](https://github.com/user-attachments/assets/a34ca83a-795f-445f-9aeb-6188849f55c8)
-   if the two passwords doesn't match, new password should be entered. <b/>
+   if the two passwords doesn't match, new password should be entered. <br/>
 ![image](https://github.com/user-attachments/assets/fdbcedb3-71c6-4c24-8ac7-5b227acc0bbc)
 
 
