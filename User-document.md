@@ -16,11 +16,11 @@
 ![image](https://github.com/user-attachments/assets/c4c98a83-83d8-4da9-ace6-0bd8790e5f56)
 2. If the input user doesn't existing. A message will be shown to indicate trying to enter user name again. And allowed login attempt will be reduced by 1\. Maximum three times attempt is allowed to login. <br/>
 ![image](https://github.com/user-attachments/assets/9a72c369-bf1c-44e5-bd4d-e50fe4d25e2a)
-3. If the input password is wrong, Wrong password message will be shown on the console, remain attempt will be also shown.<br/>
+3. If the input password is wrong, Wrong password message will be shown on the console, remain attempt will be also shown. <br/>
 ![image](https://github.com/user-attachments/assets/54d9ef5c-a254-4e3a-bcf0-d99f5eb0b3dc)
-4. If 3 attempts are all used, the application will exit automatic. 
+4. If 3 attempts are all used, the application will exit automatic. <br/>
 ![image](https://github.com/user-attachments/assets/4195b45c-39cb-42e4-817f-0b3fcda53d6f)
-5. A welcome message and the running log menu will be shown if logged in successfully.
+5. A welcome message and the running log menu will be shown if logged in successfully. <br/>
 ![image](https://github.com/user-attachments/assets/8992fa4e-c383-4395-b215-1ecdca430aae)
 # Create Account
 1. Enter 2 to create new account. Input new username. If the entered username exists, new username will need to enter again.
