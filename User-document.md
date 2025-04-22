@@ -18,7 +18,9 @@
 ![image](https://github.com/user-attachments/assets/9a72c369-bf1c-44e5-bd4d-e50fe4d25e2a)
 3. If the input password is wrong, Wrong password message will be shown on the console, remain attempt will be also shown.<br/>
 ![image](https://github.com/user-attachments/assets/54d9ef5c-a254-4e3a-bcf0-d99f5eb0b3dc)
-4.
+4. If 3 attempts are all used, the application will exit automatic.
+![image](https://github.com/user-attachments/assets/4195b45c-39cb-42e4-817f-0b3fcda53d6f)
+
 
 
 
