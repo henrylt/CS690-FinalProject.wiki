@@ -18,15 +18,19 @@
 ![image](https://github.com/user-attachments/assets/9a72c369-bf1c-44e5-bd4d-e50fe4d25e2a)
 3. If the input password is wrong, Wrong password message will be shown on the console, remain attempt will be also shown.<br/>
 ![image](https://github.com/user-attachments/assets/54d9ef5c-a254-4e3a-bcf0-d99f5eb0b3dc)
-4. If 3 attempts are all used, the application will exit automatic.
+4. If 3 attempts are all used, the application will exit automatic. 
 ![image](https://github.com/user-attachments/assets/4195b45c-39cb-42e4-817f-0b3fcda53d6f)
 5. A welcome message and the running log menu will be shown if logged in successfully.
 ![image](https://github.com/user-attachments/assets/8992fa4e-c383-4395-b215-1ecdca430aae)
 # Create Account
 1. Input new username. If the entered username exists, new username will need to enter again.
 ![image](https://github.com/user-attachments/assets/1dc75a82-c2ce-4ef8-849b-c19e063fc26c)
-2. After the username is accepted, password will need to input. 
-![image](https://github.com/user-attachments/assets/8e04b77f-cc60-427c-9718-efa33aef7550)
+2. After the username is accepted, password will need to input. <br/>
+![image](https://github.com/user-attachments/assets/a34ca83a-795f-445f-9aeb-6188849f55c8)
+   if the two passwords doesn't match, new password should be entered. <b/>
+![image](https://github.com/user-attachments/assets/fdbcedb3-71c6-4c24-8ac7-5b227acc0bbc)
+
+
 
 
 
