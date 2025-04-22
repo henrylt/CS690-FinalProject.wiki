@@ -23,7 +23,7 @@
 5. A welcome message and the running log menu will be shown if logged in successfully. <br/>
 ![image](https://github.com/user-attachments/assets/8992fa4e-c383-4395-b215-1ecdca430aae)
 # Create Account
-1. Enter 2 to create new account. Input new username. If the entered username exists, new username will need to enter again.
+1. Enter 2 to create new account. Input new username. If the entered username exists, new username will need to enter again. <br/>
 ![image](https://github.com/user-attachments/assets/1dc75a82-c2ce-4ef8-849b-c19e063fc26c)
 2. After the username is accepted, password will need to input. <br/>
 ![image](https://github.com/user-attachments/assets/a34ca83a-795f-445f-9aeb-6188849f55c8)
@@ -33,10 +33,18 @@
 ![image](https://github.com/user-attachments/assets/cf19867f-0a6b-4edc-a252-0af8dc9635b0)
 
 # Running Log Process
-## Running Log Menu, enter corresponding item number to enter
+## Running Log Menu, enter corresponding item number to select option.
 ![image](https://github.com/user-attachments/assets/7a726bd4-9447-47cd-a683-c330b01d962e)
-## input new running log. Enter running date, duration, distance and weight as required.
+1. Input new running log. Enter running date, duration, distance and weight as required. <br/>
 ![image](https://github.com/user-attachments/assets/13f9ff55-4e03-4bc0-bb05-856a68823b59)
+2. Edit running log. If editing running log is selected, all existing with order no. will be displayed. <br/>
+![image](https://github.com/user-attachments/assets/df5d6462-9d57-424d-a017-16e34ec3e598)
+<br/> enter the number of log which is intended to be edit, editable items will be shown. the selected log could be deleted as well by input 3\. Enter Q to back to previous menu. </br>
+![image](https://github.com/user-attachments/assets/34543dff-a238-4ce3-82b9-3caf549a9721)
+
+
+
+
 
 
 
