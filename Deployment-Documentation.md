@@ -7,7 +7,9 @@
 * source code could run in Windows/Linux/MacOS
 
 ### Get the app release
-The release package of RunningLog app could be downloaded [here](https://github.com/henrylt/CS690-FinalProject/releases/tag/v1.0).
+1. The release package of RunningLog app could be downloaded [here](https://github.com/henrylt/CS690-FinalProject/releases/tag/v1.0).
+2. Unzip the zip package.
+3. Double click the RunningLog.exe file to run the application.
 
 ### Running source code.
 
