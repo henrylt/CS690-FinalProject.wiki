@@ -11,13 +11,22 @@
 2. Unzip the zip package.
 3. Double click the RunningLog.exe file to run the application.
 
-### Running source code.
+### Runn source code.
 
 1. Go to the project folder. <br/>
 > cd CS690-FinalProject/RunningLogSln/RunningLog
 
 2. Enter run code command in the terminal <br/> 
 > dotnet run
+
+### Run unit test.
+
+1. Go to the project folder. <br/>
+> cd CS690-FinalProject/RunningLogSln
+
+2. Enter run code command in the terminal <br/> 
+> dotnet test
+
 
 ### Publish application
 1. Go to the project folder. <br/>
