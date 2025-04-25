@@ -29,7 +29,7 @@
 1. Go to the project folder. <br/>
 > cd CS690-FinalProject/RunningLogSln
 
-2. Enter run code command in the terminal <br/> 
+2. Enter test code command in the terminal <br/> 
 > dotnet test
 
 
