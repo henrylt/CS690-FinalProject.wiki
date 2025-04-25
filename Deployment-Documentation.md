@@ -11,6 +11,11 @@
 2. Unzip the zip package.
 3. Double click the RunningLog.exe file to run the application.
 
+### Get version 2 release
+1. [Download the release packege](https://github.com/henrylt/CS690-FinalProject/releases/tag/v2.0);
+2. Unzip the zip package.
+3. Double click the RunningLog.exe file to run the application.
+
 ### Runn source code.
 
 1. Go to the project folder. <br/>
